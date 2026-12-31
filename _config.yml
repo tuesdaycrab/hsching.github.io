@@ -1,0 +1,5 @@
+title: Hazels's Portfolio
+description: This page showcases all my completed projects. Keep an eye out for updates as I keep learning!
+remote_theme: pages-themes/cayman@v0.2.0
+plugins:
+- jekyll-remote-theme # add this line to the plugins list if you already have one
